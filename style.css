@@ -1,0 +1,116 @@
+/* Colors and font */
+body {
+  background: #F57799 ;
+  color: #F57799 ;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 16px ;
+}
+
+h1 {
+  font-size:29px ;
+}
+h2,h3{
+  color: #FB9B8F;
+  font-size: 19px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal
+}
+p{
+  color: #FDC3A1;
+  font-size: 17px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+a{
+  text-decoration: none;
+  color: #E36A6A;
+  transition: color 0.3s ease;
+}
+a:hover{
+  color: #FFF7CD;
+}
+
+
+
+/* Custom design with class */
+
+.container{
+    background: #FFEDF3;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 15px 35px rgba(50, 50, 50, 0.3);
+    width: 700px;
+    margin: 30px auto;
+}
+
+@media(max-width:760px) {
+  .container{
+    width: 600px;
+  }
+}
+
+@media(max-width:500px) {
+  .container{
+    width: 400px;
+  }
+}
+
+.box-design {
+  background: #FCF5EE;
+  padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 15px 35px rgba(50, 50, 50, 0.3);
+    margin: 20px auto;
+    text-align: center;
+}
+
+
+.img-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-yellow {
+  background-color: #E36A6A;
+  color: #FFFCFB;
+  padding: 14px 19px;
+  border-radius: 6px;
+}
+
+.btn-yellow:hover {
+  background-color: #FFB2B2;
+  color: #FFFCFB;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.list-inline li {
+  display: inline-block;
+}
+
+.list-inline i {
+  font-size: 50px;
+  color: #E36A6A;
+}
+
+.list-inline i:hover {
+  color: #FFF7CD;
+}
+
+#introduction p {
+  margin-bottom: 40px;
+}
